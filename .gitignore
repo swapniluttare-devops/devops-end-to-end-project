@@ -1,0 +1,6 @@
+--pycache--/
+*.pyc
+.terraform/
+*.tfstate
+*.tfstate.backup
+.env
